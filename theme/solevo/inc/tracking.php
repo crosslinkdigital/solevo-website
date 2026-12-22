@@ -4,6 +4,7 @@
  * GA4 and any other tags are configured inside Tag Manager; the theme loads no GA4 code itself.
  * Click events pushed to the dataLayer by assets/js/site.js:
  *   click_book_physio, click_book_class, click_call, click_email, form_submit
+ * Shop page (assets/js/shop.js): shop_add_to_cart, shop_view_cart
  *
  * @package Solevo
  */
