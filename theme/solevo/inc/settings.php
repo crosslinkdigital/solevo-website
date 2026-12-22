@@ -36,6 +36,8 @@ function solevo_setting_fields() {
 		'instagram_url' => array( 'label' => 'Instagram URL', 'default' => 'https://www.instagram.com/solevo.studio/', 'type' => 'url' ),
 		'tfc_url'       => array( 'label' => 'The Foot Company URL', 'default' => '', 'type' => 'url' ),
 		'suburbs'       => array( 'label' => 'Suburbs served', 'default' => 'Brookvale, Dee Why, Manly, Freshwater, Curl Curl, Allambie Heights, Frenchs Forest, Narraweena, Cromer, Collaroy', 'type' => 'textarea', 'help' => 'Comma separated. Listed as plain text on Contact.' ),
+		'shop_domain'   => array( 'label' => 'Shop: Shopify store address', 'default' => '', 'type' => 'text', 'help' => 'The store\'s myshopify.com address, e.g. solevo.myshopify.com (Shopify admin > Settings > Domains). Empty: the Shop page shows "coming soon" and loads nothing from Shopify.' ),
+		'shop_collection' => array( 'label' => 'Shop: collection handle', 'default' => '', 'type' => 'text', 'help' => 'Optional. To show only some products, put them in a Shopify collection and paste its handle (the last part of its URL, e.g. solevo). Empty: every product the store sells online.' ),
 		'gtm_id'        => array( 'label' => 'Google Tag Manager ID', 'default' => 'GTM-MQFNQD4R', 'type' => 'text', 'help' => 'Format GTM-XXXXXXX. All tracking (GA4 included) is set up inside Tag Manager. Not loaded for logged-in editors.' ),
 	);
 }

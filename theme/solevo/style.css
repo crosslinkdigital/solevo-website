@@ -7,7 +7,7 @@ Description: Custom block theme for Solevo Physio & Studio, Brookvale. A replica
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 1.4.23
+Version: 1.5.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: solevo
@@ -1371,3 +1371,23 @@ body { font-weight: 400; color: #2F2E2C; }
 .solevo-related-posts__inner { max-width: 1152px; margin: 0 auto; }
 .solevo-ds .solevo-related-posts h2.wp-block-heading { margin: 0 0 1.75rem; }
 .solevo-related-posts .solevo-more { margin-top: 1.5rem !important; }
+
+/* ---- Shop (1.5.0): Shopify products via Storefront Web Components, see inc/shop.php ---- */
+.solevo-shop { margin: 2rem 0; }
+.solevo-shop__bar { display: flex; justify-content: flex-end; margin-bottom: 1.25rem; }
+.solevo-shop__cart-btn { background: transparent; border: 1.5px solid var(--s-olive); color: var(--s-olive); padding: .75rem 1.5rem; font-family: var(--s-sans); font-size: var(--fs-button); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+.solevo-shop__cart-btn:hover { background: var(--s-olive); color: #fff; }
+.solevo-shop__grid shopify-list-context { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; }
+.solevo-shop__loading, .solevo-shop__note, .solevo-shop--soon p { font-size: var(--fs-small); color: var(--s-muted); }
+.solevo-shop__note { margin-top: 1.5rem; }
+.solevo-product { display: flex; flex-direction: column; gap: .6rem; height: 100%; padding: 1.25rem; background: var(--s-paper); border: 1px solid var(--s-line); }
+.solevo-product__media { aspect-ratio: 1; overflow: hidden; background: var(--s-linen); }
+.solevo-product__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.solevo-product__title { margin: .25rem 0 0; font-family: var(--s-serif); font-size: var(--fs-card); font-weight: 500; line-height: 1.2; color: var(--s-ink); }
+.solevo-product__price { margin: 0; font-size: var(--fs-small); color: var(--s-text); }
+.solevo-product__add { margin-top: auto; background: var(--s-olive); color: #fff; border: 0; padding: .85rem 1.25rem; font-family: var(--s-sans); font-size: var(--fs-button); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+.solevo-product__add:hover { background: var(--s-olive-deep); }
+.solevo-product__add[disabled] { background: var(--s-num); cursor: not-allowed; }
+shopify-cart::part(primary-button) { background: var(--s-olive); color: #fff; border-radius: 0; font-family: var(--s-sans); letter-spacing: .08em; text-transform: uppercase; }
+shopify-cart::part(secondary-button), shopify-cart::part(tertiary-button) { color: var(--s-olive); border-color: var(--s-olive); border-radius: 0; }
+shopify-cart::part(dialog) { font-family: var(--s-sans); color: var(--s-text); border-radius: 0; }
